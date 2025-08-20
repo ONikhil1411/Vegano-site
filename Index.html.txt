@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vegano's – India's First Pure Veg Pizza Chain</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">🍕 Vegano's</div>
+    <nav>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#order">Order</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>India’s First Pure Veg Pizza Chain</h1>
+    <p>Freshly Baked. Purely Veg. Delivered with Heart.</p>
+    <div class="cta-buttons">
+      <a href="#order" class="btn">Order Now</a>
+      <a href="#store" class="btn secondary">Find a Store</a>
+    </div>
+  </section>
+
+  <section id="story" class="story">
+    <h2>Why Vegano’s?</h2>
+    <p>Founded in Pune, Vegano’s was born from a simple idea: to create a pizza experience that’s 100% vegetarian, uncompromisingly fresh, and proudly Indian.</p>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>Our Menu</h2>
+    <p>Explore our classic veg pizzas, Jain-friendly options, and regional specials.</p>
+    <!-- Add menu items here -->
+  </section>
+
+  <section id="order" class="order">
+    <h2>Order Online</h2>
+    <p>Enter your location to get started.</p>
+    <!-- Add ordering system or embed delivery partner -->
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Vegano's. All rights reserved.</p>
+    <div class="social-icons">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">WhatsApp</a>
+    </div>
+  </footer>
+</body>
+</html>
